@@ -1,0 +1,14 @@
+{
+  "name": "Rema Codespace",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "editor.fontSize": 14,
+        "files.autoSave": "afterDelay"
+      },
+      "extensions": [
+        "esbenp.prettier-vscode"
+      ]
+    }
+  }
+}
